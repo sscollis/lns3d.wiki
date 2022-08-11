@@ -1,4 +1,4 @@
-Welcome to the LNS3D wiki!
+## Welcome to the LNS3D wiki!
 
 Please visit the [LNS3D webpage](https://sscollis.github.io/lns3d/) and [GitHub README.md](https://github.com/sscollis/lns3d#readme) for more details. 
 
