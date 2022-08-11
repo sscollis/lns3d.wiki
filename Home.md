@@ -1,6 +1,6 @@
-Welcome to the lns3d wiki!
+Welcome to the LNS3D wiki!
 
-Please visit the [lns3d web page](https://sscollis.github.io/lns3d/) and [GitHub README.md](https://github.com/sscollis/lns3d#readme) for more details. 
+Please visit the [LNS3D webpage](https://sscollis.github.io/lns3d/) and [GitHub README.md](https://github.com/sscollis/lns3d#readme) for more details. 
 
 Here is an example nonlinear calculation of two Orseen vortices rebounding from 
 a no-slip wall.
